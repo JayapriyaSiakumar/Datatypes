@@ -1,0 +1,66 @@
+			DataTypes
+
+Definition:
+    Data types are the types of data that can be stored in a variable.
+
+    JavaScript supports several data types, categorized primarily into primitive and non-primitive (or reference) types.
+
+Primitive
+	Primitive data type means a variable which holds only one value.	
+So, there are 7 primitive data types: string, number, boolean, undefined, null, symbol, bigint.
+
+   1.Number: Represents both integer and floating-point numbers.
+      Example:
+	let age = 30
+   	let price = 19.99
+
+  2.String: Represents a sequence of characters, enclosed in single or double quotes
+      Example:
+	let greeting= “Welcome”
+           let name = “Priya”
+
+ 3.Boolean: Represents a logical entity and can only be true or false.
+    Example:
+	let switch_on= true
+
+4.Undefined: Represents a variable that has been declared but not yet assigned a value
+   Example:
+	let city
+	=>(city value is not defined  - undefined datatype)
+
+5.Null: Represents the intentional absence of any object value
+   Example:
+	let user = null
+
+6.BigInt: It is a Number data type for high digit values.
+   Example:
+	let bigNumber = 9007199254740991n
+
+7.Symbol: It represents a unique and immutable value
+   Example:
+           const symbol1 = Symbol('description');
+  	const symbol2 = Symbol('description');
+console.log(symbol1 === symbol2); // false
+
+Non-Primitive
+
+1.Array: Collection of values stored in variables within square brackets.
+Example:
+	let arr = [1,2,3,4,5]
+let fruits= [‘’apple”,”Guva”,”Pine-apple”] 
+
+2.Object:  Values are stored in variable  as key - value pair 
+Example:
+	let person = {
+	Name: “Priya”,
+	Email: “test@mail.com”,
+	user_exists:true
+}
+
+
+
+
+
+ 
+	
+
